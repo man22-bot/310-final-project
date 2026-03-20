@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Poem</title>
+
+    <style>
+        body {
+            font-family: Versina;
+            margin: 40px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        input {
+            padding: 8px;
+            width: 300px;
+        }
+
+        button {
+            padding: 8px 12px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+        }
+    </style>    
+</head>
+<body>
+    <h1>Poem of the Day!</h1>
+
+    <!-- Remember that {} is just inserting python values into HTML, meaning more user friednly! -->
+    <p><strong>Schedule:</strong> {{ schedule }}</p>
+    <p><strong>Mood:</strong> {{ mood }}</p>
+
+    <h2>{{ title }}</h2>
+
+    {% for line in lines %}
+        <p>{{ line }}</p>
+    <!-- AI. End of loop -->
+    {% endfor %}
+
+    <br>
+    <!-- AI. Takes user back to homepage. -->
+    <a href="/">Go back</a>
+</body>
+</html>

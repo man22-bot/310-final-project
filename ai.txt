@@ -1,0 +1,22 @@
+- What is AI
+- What I prompted
+- What I modified
+Here is my AI usage acknowledgement for the final project!
+
+In app.py
+- Exception handling. I prompted how should I adress JSON error messages.
+- filter_data variable, .join. I prompted how to best filter out poems of a certain length,
+since it wouldn't be apropriate for users to receive a really long poem. 
+- if best_poem is None. I prompted what could I implement to be a catch all case, instead of
+  the user being met with "no poems match your schedule"
+- request.form, __name__ == '__main__'. I prompted how to begin the routes, as I needed direction on what to do with HTML pages. 
+- import string, words variable. I prompted that my logic is not working, and the problem was not in my logic but case sensitivity. 
+
+In index.html
+- <style>. I prompted what is the typical and is user friendly style to use for html. I modified the font.
+- <form>. I prompted to walk me through what the user first sees on the homepage.
+
+In result.html
+- <style>. Same as index.html.
+- for loop. I prompted what the syntax is in writing for loops in html. 
+- go back button. I prompted a clear go back button for the user when they reach the end of the poem. 

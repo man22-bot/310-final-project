@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Poem Generator</title>
+
+    <style>
+        body {
+            font-family: Versina;
+            margin: 40px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        input {
+            padding: 8px;
+            width: 300px;
+        }
+
+        button {
+            padding: 8px 12px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Enter your schedule</h1>
+    
+    <!-- AI. -->
+        <!-- form sends data to /result route in app.py -->
+        <!-- method="POST" > sending user input and not just loading a page -->
+    <form action="/result" method="POST">
+        <!-- AI. -->
+            <!-- name="schedule" > key used in Flask (request.form['schedule']) -->
+            <!-- placeholder > shows example text inside the box -->
+        <input type="text" name="schedule" placeholder="e.g. midterm, gym, meeting">
+        <button type="submit">Generate Poem</button>
+    </form>
+</body>
+</html>
